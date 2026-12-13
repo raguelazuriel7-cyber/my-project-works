@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS bookings (
+  id BIGINT AUTO_INCREMENT PRIMARY KEY,
+  customer_name VARCHAR(100) NOT NULL,
+  phone VARCHAR(15) NOT NULL,
+  address VARCHAR(255) NOT NULL,
+  service VARCHAR(50) NOT NULL,
+  booking_date DATE NOT NULL,
+  technician VARCHAR(100),
+  status VARCHAR(20) NOT NULL DEFAULT 'PENDING'
+);
