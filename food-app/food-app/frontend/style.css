@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #fff7f2; color: #35221a; }
+header { background: #c2410c; color: #fff; padding: 16px; text-align: center; }
+header h1 { margin: 0 0 10px; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+nav button { background: #fff; color: #c2410c; }
+main { max-width: 900px; margin: auto; padding: 16px; }
+section { display: none; }
+section.active { display: block; }
+#msg { min-height: 1.4em; font-weight: 600; }
+input, select, button { font: inherit; padding: 9px 12px; border: 1px solid #e5cdc0; border-radius: 8px; }
+button { background: #c2410c; color: #fff; border: 0; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+.filters { display: flex; gap: 8px; margin-bottom: 14px; }
+.filters input { flex: 1; min-width: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+.card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 12px; box-shadow: 0 2px 8px #0001; }
+.grid .card { margin: 0; }
+.card h3 { margin: 0 0 6px; }
+form.card { display: grid; gap: 8px; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 6px 0; }
+.row span { flex: 1; }

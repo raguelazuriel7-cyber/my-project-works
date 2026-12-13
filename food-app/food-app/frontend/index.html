@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TastyBox</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>TastyBox</h1>
+    <nav>
+      <button data-view="menu">Menu</button>
+      <button data-view="cart">Cart (<span id="count">0</span>)</button>
+      <button data-view="orders" id="ordersBtn">My Orders</button>
+      <button data-view="admin" id="adminBtn">Admin</button>
+      <button data-view="account" id="accountBtn">Login</button>
+    </nav>
+  </header>
+  <main>
+    <p id="msg" role="status"></p>
+
+    <section id="menu">
+      <div class="filters">
+        <input id="search" placeholder="Search food">
+        <select id="category"></select>
+      </div>
+      <div id="foods" class="grid"></div>
+    </section>
+
+    <section id="cart">
+      <div id="cartItems" class="card"></div>
+      <form id="checkout" class="card">
+        <input name="address" placeholder="Delivery address" maxlength="200" required>
+        <input name="phone" placeholder="Phone (10 digits)" pattern="[0-9]{10}" required>
+        <button>Place order (Cash on delivery)</button>
+      </form>
+    </section>
+
+    <section id="orders"><div id="orderList"></div></section>
+
+    <section id="admin">
+      <p id="sales" class="card"></p>
+      <form id="foodForm" class="card">
+        <input name="name" placeholder="Food name" required>
+        <input name="category" placeholder="Category" required>
+        <input name="price" type="number" min="1" placeholder="Price (Rs)" required>
+        <button>Add food</button>
+      </form>
+      <div id="adminFoods" class="card"></div>
+      <div id="adminOrders"></div>
+    </section>
+
+    <section id="account">
+      <form id="auth" class="card">
+        <input name="name" placeholder="Name (only for new account)">
+        <input name="email" type="email" placeholder="Email" required>
+        <input name="password" type="password" placeholder="Password" minlength="6" required>
+        <button value="login">Login</button>
+        <button value="register">Create account</button>
+      </form>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
