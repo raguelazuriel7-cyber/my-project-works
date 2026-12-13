@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LearnHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>LearnHub</h1>
+    <p>Learn from teachers, one course at a time</p>
+  </header>
+  <main>
+    <p id="msg" role="status"></p>
+    <h2>Courses</h2>
+    <div id="courses" class="grid"></div>
+    <section class="card">
+      <h2>Teachers: add a course</h2>
+      <form id="form">
+        <input name="title" placeholder="Course title" maxlength="100" required>
+        <input name="teacher" placeholder="Teacher name" maxlength="100" required>
+        <input name="description" placeholder="Short description" maxlength="300" required>
+        <button>Add course</button>
+      </form>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
